@@ -1,44 +1,131 @@
-# EX No.5.1.DESIGN THE 3D MODEL AS PROVIDED AND CONVERT TO ORTHOGRAPHIC VIEW
-## DATE:
 
-## AIM: 
-To create orthographic view of given 3D model
+# Ex.No.5.1 - Design the 3D Model as Provided and Convert to Orthographic View
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
+## AIM
+
+To create orthographic view of given 3D model.
+
+## REQUIREMENTS
+
+1. Autodesk Fusion 360
 2. Windows 10
-3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+3. 16 GB of RAM (Integrated graphics recommend 1 GB or more)
+4. 2.5 Mbps or faster download; 500 Kbps or faster upload.
 
-## PROCEDURE:
+## PROCEDURE
 
-### STEP-1:
-Open Fusion 360 and select file and click new file
+### Step 1: Creating a New Design
 
-### STEP-2:
-Select sketch option and choose create sketch
+1. Open Autodesk Fusion 360 and create a new design.
+2. Set the document units to Millimeters (mm).
+3. Select the XY plane and create a new sketch.
 
-### STEP-3: 
-1. Create the sketch using circle, line, trim operations as shown in figure
-2. Apply finish sketch 
+![image alt]()
 
-### STEP-4:
- Use the extrude option to convert the 2D to 3D.
+### Step 2: Drawing the Outer Flange Profile
 
-### STEP-5:
-Switch to drawing mode from design mode 
-          
-### STEP-6:
-1. Select the base view and position the model to project from base view 
-2. Select the projected view to generate orthographic projections
+1. Draw the outer flange profile using Line, Arc and Slot tools.
+2. Apply the overall dimensions of 120 mm length and 80 mm width.
 
-## INPUT
-![image](https://user-images.githubusercontent.com/113594316/199408705-ed302b2a-90c3-41c0-9cc4-791a93366e2a.png)
+![image alt]()
+
+### Step 3: Creating Mounting Holes and Lug Profiles
+
+1. Create the four mounting-hole positions and the two centreline lug profiles.
+2. Apply the required dimensions using Sketch Dimension (D).
+
+![image alt]()
+
+### Step 4: Creating the Base
+
+1. Finish the sketch.
+2. Use Extrude (E) to create the base thickness of 15 mm.
+
+![image alt]()
+
+### Step 5: Creating the Upper Body
+
+1. Select the top face and create another sketch for the upper body profile.
+2. Use Line and Arc tools to draw the required symmetrical shape.
+3. Finish the sketch and use Extrude with the Join option to form the upper body.
+
+![image alt]()
+
+### Step 6: Creating the Bottom Projecting Profile
+
+1. Select the bottom face and create a sketch for the bottom projecting profile.
+2. Extrude the profile using Join according to section C-C.
+
+### Step 7: Creating the Raised Circular Boss
+
+1. Select the top face and sketch a central circle.
+2. Use Extrude with Join to create the raised circular boss.
+
+![image alt]()
+
+### Step 8: Creating Concentric Circles
+
+1. Create concentric circles on the boss face with the following diameters:
+   - Ø46 mm
+   - Ø40 mm
+   - Ø20 mm
+   - Ø10 mm
+
+### Step 9: Creating the Central Stepped Opening
+
+1. Use Extrude Cut to create the central stepped opening.
+2. Create the required internal recesses according to sections B-B and C-C.
+
+![image alt]()
+
+### Step 10: Creating the Rectangular Recess
+
+1. Select the bottom face and sketch the rectangular recess profile.
+2. Use Extrude Cut to create the 30 mm deep recess.
+3. Create the specified 3 mm shallow recess.
+
+### Step 11: Creating the Mounting Holes
+
+1. Use the Hole command to create the mounting holes according to the drawing dimensions.
+2. Apply the 2 × Ø12 hole specification where indicated.
+
+![image alt]()
+
+### Step 12: Creating Symmetrical Features
+
+1. Use the Mirror or Pattern command where appropriate to create symmetrical features.
+
+![image alt]()
+
+### Step 13: Applying Fillet
+
+1. Apply Fillet (F) with R2 and R12 radii to the specified edges.
+
+![image alt]()
+
+### Step 14: Checking and Saving the Model
+
+1. Check the completed 3D model against the isometric view.
+2. Save the design.
+
+### Step 15: Creating the Engineering Drawing
+
+1. Open File → New Drawing → From Design.
+2. Generate the Top, Front and Side views.
+3. Generate the sectional views B-B and C-C.
+
+![image alt]()
 
 ## OUTPUT
 
+### 3D Model
 
-## RESULT:
-Thus, the given 3D model is converted into orthographic view.
+![image alt]()
 
+### 2D Engineering Drawing
 
+![image alt]()
+
+## RESULT
+
+Thus the given sketch is drawn and drafted using the Fusion 360 tool.
